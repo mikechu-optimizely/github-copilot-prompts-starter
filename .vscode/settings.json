@@ -1,0 +1,9 @@
+{
+    "github.copilot.chat.commitMessageGeneration.instructions": [
+    {
+      "text": "Use conventional commit message format with no details. Infer a client name from the path or content and add to the message. Use one of these types `chore:`, `docs:`, `refactor:`, `perf:`, `test:`. Never add a scope. Never add a period at the end of the message.",
+    }
+  ],
+  "github.copilot.chat.codesearch.enabled": true,
+  "chat.promptFiles": true
+}
